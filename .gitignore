@@ -1,0 +1,20 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Backend (Spring Boot)
+Backend/target/
+Backend/.mvn/
+Backend/logs/
+
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env
+
+# Env files
+.env
+
+# OS
+.DS_Store
+Thumbs.db
